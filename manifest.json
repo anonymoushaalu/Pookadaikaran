@@ -1,0 +1,24 @@
+{
+  "name": "Blossom Shop - Flower Delivery",
+  "short_name": "Blossom Shop",
+  "description": "Your premium destination for fresh flowers delivered to your doorstep",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffeef8",
+  "theme_color": "#ff69b4",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

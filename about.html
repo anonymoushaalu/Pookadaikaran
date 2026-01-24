@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Blossom Shop - Your trusted flower delivery service">
+    <meta name="theme-color" content="#ff69b4">
+    <title>About Us - Blossom Shop</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="icon-192.png">
+    <style>
+        .about-container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 2rem;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .about-card {
+            background: white;
+            border-radius: 15px;
+            padding: 3rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 5px 15px rgba(255, 105, 180, 0.2);
+            animation: slideIn 0.6s ease-out forwards;
+        }
+        
+        .about-card h2 {
+            color: #ff1493;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .about-card p {
+            color: #666;
+            line-height: 1.8;
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+        
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .value-card {
+            text-align: center;
+            padding: 2rem;
+            background: linear-gradient(135deg, #fff0f8, #ffe5f0);
+            border-radius: 10px;
+            transition: all 0.3s ease;
+        }
+        
+        .value-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(255, 105, 180, 0.3);
+        }
+        
+        .value-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .value-card h3 {
+            color: #ff1493;
+            margin-bottom: 0.5rem;
+        }
+        
+        .value-card p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+        
+        .team-section {
+            margin-top: 3rem;
+        }
+        
+        .stat-boxes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .stat-box {
+            background: linear-gradient(135deg, #ff69b4, #ff1493);
+            color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+        
+        .stat-label {
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="petals-container" id="petalsContainer"></div>
+    <canvas id="rootCanvas"></canvas>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo"><a href="index.html" style="display: flex; align-items: center; gap: 10px;"><img src="https://loremflickr.com/100/100/flower,shop" alt="Logo">பூ கடை காரன் | Poo Kadai Kaaran</a></h1>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="lifecycle.html">Flower Guide</a></li>
+                <li><a href="cart.html">Cart <span class="cart-badge" id="cartBadge">0</span></a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2 class="hero-title fade-in">About Blossom Shop</h2>
+            <p class="hero-subtitle fade-in-delay">Spreading joy through flowers since 2020</p>
+        </div>
+    </section>
+
+    <div class="about-container">
+        <!-- Marquee Section -->
+        <div class="marquee-container" style="margin-bottom: 2rem; border-radius: 10px;">
+             <div class="marquee-content" id="marqueeContent">Fact: South India is home to some of the most exotic and fragrant flowers in the world.</div>
+        </div>
+
+        <div class="about-card">
+            <h2>Our Story</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 1rem;">
+                <img src="https://loremflickr.com/300/200/flower,garden" alt="Flower Garden" style="width:100%; border-radius:10px;">
+                <img src="https://loremflickr.com/300/200/lotus,india" alt="Lotus Pond" style="width:100%; border-radius:10px;">
+                <img src="https://loremflickr.com/300/200/rose,india" alt="Rose Garden" style="width:100%; border-radius:10px;">
+            </div>
+            <p>
+                Blossom Shop began with a simple dream: to bring the beauty and joy of fresh flowers to every doorstep. Founded in 2020, we've grown from a small local florist to a trusted name in flower delivery, serving thousands of happy customers.
+            </p>
+            <p>
+                Our passion for flowers goes beyond just selling them. We believe in the power of nature to brighten days, celebrate moments, and express emotions that words cannot capture. Every bouquet we create is crafted with love, care, and the finest blooms available.
+            </p>
+            <p>
+                We work directly with local growers and sustainable farms to ensure our flowers are not only beautiful but also ethically sourced. This commitment to quality and sustainability is at the heart of everything we do.
+            </p>
+        </div>
+
+        <div class="about-card">
+            <h2>Our Mission</h2>
+            <p>
+                To deliver happiness, one bouquet at a time. We strive to make every occasion special by providing premium quality flowers with exceptional service, while supporting sustainable farming practices and local communities.
+            </p>
+        </div>
+
+        <div class="stat-boxes">
+            <div class="stat-box">
+                <div class="stat-number">10,000+</div>
+                <div class="stat-label">Happy Customers</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">50+</div>
+                <div class="stat-label">Flower Varieties</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Satisfaction Rate</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">24/7</div>
+                <div class="stat-label">Customer Support</div>
+            </div>
+        </div>
+
+        <div class="about-card">
+            <h2>Our Values</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">🌱</div>
+                    <h3>Sustainability</h3>
+                    <p>We partner with eco-friendly farms and use recyclable packaging to protect our planet.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">💎</div>
+                    <h3>Quality</h3>
+                    <p>Only the freshest, most beautiful flowers make it into our bouquets.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">❤️</div>
+                    <h3>Care</h3>
+                    <p>Every arrangement is handcrafted with attention to detail and love.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">⚡</div>
+                    <h3>Speed</h3>
+                    <p>Fast, reliable delivery to ensure your flowers arrive fresh and on time.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-card">
+            <h2>Why Choose Us?</h2>
+            <p>✅ <strong>Freshness Guaranteed:</strong> All flowers are cut fresh and delivered within 24 hours</p>
+            <p>✅ <strong>Expert Florists:</strong> Our team has over 50 years of combined experience</p>
+            <p>✅ <strong>Free Delivery:</strong> On orders over $50 within the local area</p>
+            <p>✅ <strong>Same-Day Delivery:</strong> Order before noon for same-day delivery</p>
+            <p>✅ <strong>Satisfaction Guarantee:</strong> Not happy? We'll make it right or refund you</p>
+            <p>✅ <strong>Eco-Friendly:</strong> Sustainable sourcing and biodegradable packaging</p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 பூ கடை காரன் | Poo Kadai Kaaran. Fresh flowers, delivered with love.</p>
+    </footer>
+
+    <script src="app.js"></script>
+    <script>
+        // Ensure marquee works on this page too by calling the function
+        document.addEventListener('DOMContentLoaded', updateMarquee);
+    </script>
+</body>
+</html>
