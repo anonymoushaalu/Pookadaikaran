@@ -1,24 +1,33 @@
 {
-  "name": "Blossom Shop - Flower Delivery",
-  "short_name": "Blossom Shop",
-  "description": "Your premium destination for fresh flowers delivered to your doorstep",
+  "name": "பூ கடை காரன் | Poo Kadai Kaaran - South Indian Flower Shop",
+  "short_name": "Poo Kadai",
+  "description": "Your premium destination for fresh South Indian flowers delivered to your doorstep",
   "start_url": "/index.html",
   "display": "standalone",
-  "background_color": "#ffeef8",
+  "background_color": "#f5f0e8",
   "theme_color": "#ff69b4",
   "orientation": "portrait-primary",
+  "scope": "/",
   "icons": [
     {
-      "src": "icon-192.png",
+      "src": "https://loremflickr.com/192/192/flower,shop",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "icon-512.png",
+      "src": "https://loremflickr.com/512/512/flower,shop",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
+    }
+  ],
+  "categories": ["shopping", "lifestyle"],
+  "screenshots": [
+    {
+      "src": "https://loremflickr.com/540/720/flower,shop",
+      "sizes": "540x720",
+      "type": "image/png"
     }
   ]
 }

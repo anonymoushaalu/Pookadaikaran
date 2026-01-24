@@ -1,4 +1,4 @@
-const CACHE_NAME = 'blossom-shop-v1';
+const CACHE_NAME = 'poo-kadai-kaaran-v1';
 const urlsToCache = [
   '/',
   '/index.html',
@@ -7,7 +7,8 @@ const urlsToCache = [
   '/about.html',
   '/contact.html',
   '/styles.css',
-  '/app.js'
+  '/app.js',
+  '/manifest.json'
 ];
 
 // Install event - cache resources
